@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "id": "addon-template",
+  "id": "packetmineplus",
   "version": "${version}",
-  "name": "Addon Template",
-  "description": "An addon template for Meteor Client addons.",
+  "name": "PacketMine+",
+  "description": "PacketMine with swing injection and decimal timing.",
   "authors": [
     "seasnail"
   ],

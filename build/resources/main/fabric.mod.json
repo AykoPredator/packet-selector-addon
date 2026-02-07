@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "packetmineplus",
+  "version": "0.1.0",
+  "name": "PacketMine+",
+  "description": "PacketMine with swing injection and decimal timing.",
+  "authors": [
+    "seasnail"
+  ],
+  "contact": {
+    "sources": "https://github.com/MeteorDevelopment/meteor-addon-template"
+  },
+  "icon": "assets/template/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "meteor": [
+      "com.example.addon.AddonTemplate"
+    ]
+  },
+  "mixins": [
+    "addon-template.mixins.json"
+  ],
+  "custom": {
+    "meteor-client:color": "225,25,25",
+    "modmenu": {
+      "parent": {
+        "id": "meteor-client"
+      }
+    }
+  },
+  "depends": {
+    "java": ">=21",
+    "minecraft": ["1.21.4"],
+    "meteor-client": "*"
+  }
+}
